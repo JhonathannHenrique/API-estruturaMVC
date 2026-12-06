@@ -1,3 +1,4 @@
+require('dotenv').config();
 const express = require('express');
 const userApi = require('./API/user');
 const ProjectApi = require('./API/project');
